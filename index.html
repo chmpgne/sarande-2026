@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Sarandë 2026 — Option 1 vs Option 2</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root{
+    --ink:#1b2a33; --muted:#5d7280; --line:#dfe6ea; --bg:#f7f9fa; --card:#fff;
+    --o1:#2b7a9b; --o1-soft:#e3f0f5;
+    --o2:#d98324; --o2-soft:#fbeeda;
+    --good:#2f7d54; --warn:#b0561a; --bad:#b3352c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;}
+  .wrap{max-width:1080px;margin:0 auto;padding:32px 24px 72px}
+  h1{font-size:30px;line-height:1.2;margin:0 0 6px;letter-spacing:-.02em}
+  h2{font-size:21px;margin:44px 0 14px;letter-spacing:-.01em}
+  h3{font-size:15px;margin:0 0 10px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+  p{margin:0 0 12px}
+  .sub{color:var(--muted);margin:0 0 22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px}
+  .banner{background:#eef6f1;border:1px solid #bcdcc9;border-radius:10px;padding:14px 18px;margin-bottom:26px;font-size:14.5px}
+  .banner b{color:var(--good)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:800px){.grid2,.grid3{grid-template-columns:1fr}}
+  table{width:100%;border-collapse:collapse;font-size:14.5px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+  th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+  tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none;padding-top:12px}
+  .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;
+    text-transform:uppercase;padding:3px 9px;border-radius:20px;vertical-align:2px}
+  .t1{background:var(--o1-soft);color:var(--o1)}
+  .t2{background:var(--o2-soft);color:#a3610f}
+  .big{font-size:34px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+  .big.o1{color:var(--o1)} .big.o2{color:var(--o2)}
+  .lil{font-size:13px;color:var(--muted)}
+  .chartbox{position:relative;height:300px}
+  .chartbox.tall{height:340px}
+  ul{margin:0 0 12px;padding-left:20px} li{margin-bottom:6px}
+  .ok{color:var(--good);font-weight:600}
+  .no{color:var(--bad);font-weight:600}
+  .mid{color:var(--warn);font-weight:600}
+  .up{color:var(--bad)} .down{color:var(--good)}
+  .foot{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+  .foot a{color:var(--muted)}
+  code{background:#eef2f4;padding:1px 5px;border-radius:4px;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Sarandë, September 2026 — Option 1 vs Option 2</h1>
+<p class="sub">Budapest → Corfu → ferry. Costs per person, based on 3 people sharing.</p>
+
+<div class="banner">
+<b>Fares verified live on Ryanair, 3 passengers, just now.</b> Every flight number on this page is confirmed, not estimated. Both flights still show <em>"5 seats left at this price"</em>.
+</div>
+
+<!-- ============ THE TWO OPTIONS ============ -->
+<h2>The two options</h2>
+<div class="grid2">
+  <div class="card" style="border-top:3px solid var(--o1)">
+    <span class="tag t1">Option 1</span>
+    <div class="big o1" style="margin:10px 0 2px">14 days</div>
+    <div class="lil" style="margin-bottom:14px">11 nights in Sarandë</div>
+    <table>
+      <tr><td>Leave Kyiv</td><td class="n"><b>Fri 11 Sep</b>, 09:43</td></tr>
+      <tr><td>Fly BUD → CFU</td><td class="n"><b>Sat 12 Sep</b>, 16:10 → 18:50</td></tr>
+      <tr><td>In Sarandë</td><td class="n">Sat 12 – Wed 23 Sep</td></tr>
+      <tr><td>Fly CFU → BUD</td><td class="n"><b>Wed 23 Sep</b>, 10:45 → 11:30</td></tr>
+      <tr><td>Home in Kyiv</td><td class="n"><b>Thu 24 Sep</b>, 19:16</td></tr>
+    </table>
+    <p class="lil" style="margin-top:14px">Arrives Sarandë ~20:15, after dark. 10-hour wait in Budapest outbound.</p>
+  </div>
+  <div class="card" style="border-top:3px solid var(--o2)">
+    <span class="tag t2">Option 2</span>
+    <div class="big o2" style="margin:10px 0 2px">16 days</div>
+    <div class="lil" style="margin-bottom:14px">14 nights in Sarandë</div>
+    <table>
+      <tr><td>Leave Kyiv</td><td class="n"><b>Tue 8 Sep</b>, 09:43</td></tr>
+      <tr><td>Fly BUD → CFU</td><td class="n"><b>Wed 9 Sep</b>, 12:10 → 14:50</td></tr>
+      <tr><td>In Sarandë</td><td class="n">Wed 9 – Wed 23 Sep</td></tr>
+      <tr><td>Fly CFU → BUD</td><td class="n"><b>Wed 23 Sep</b>, 10:45 → 11:30</td></tr>
+      <tr><td>Home in Kyiv</td><td class="n"><b>Thu 24 Sep</b>, 19:16</td></tr>
+    </table>
+    <p class="lil" style="margin-top:14px">Arrives Sarandë ~17:00, in daylight, unpacked before dinner. 6-hour wait in Budapest.</p>
+  </div>
+</div>
+
+<!-- ============ FARE TYPES ============ -->
+<h2>Ryanair fares — Basic, Regular, Plus</h2>
+<p>Verified on Ryanair's booking engine for 3 adults, in HUF, converted at 1 EUR = 362 HUF. The bundle applies to <b>all passengers on all flights</b> — you cannot mix them.</p>
+
+<div class="card">
+<table>
+  <thead><tr><th>Fare</th><th>What you get</th><th class="n">Option 1<br><span class="lil">per person</span></th><th class="n">Option 2<br><span class="lil">per person</span></th><th class="n">Difference</th></tr></thead>
+  <tbody>
+    <tr><td><b>Basic</b></td><td>1 small bag, 40×20×25 cm, under the seat</td><td class="n"><b>€158</b></td><td class="n"><b>€191</b></td><td class="n up">+€33</td></tr>
+    <tr><td><b>Regular</b></td><td>+ reserved seat, priority boarding, 10 kg cabin bag 55×40×20</td><td class="n"><b>€230</b></td><td class="n"><b>€261</b></td><td class="n up">+€31</td></tr>
+    <tr><td><b>Plus</b></td><td>+ reserved seat, 20 kg checked bag <span class="lil">(no priority, no 10 kg cabin bag)</span></td><td class="n"><b>€257</b></td><td class="n"><b>€289</b></td><td class="n up">+€32</td></tr>
+    <tr><td><b>Flexi Plus</b></td><td>+ everything, free flight changes</td><td class="n">€343</td><td class="n">€378</td><td class="n up">+€35</td></tr>
+    <tr class="total"><td>Group of 3, Basic</td><td class="lil">Ft171,537 vs Ft207,369</td><td class="n">€474</td><td class="n">€573</td><td class="n up">+€99</td></tr>
+  </tbody>
+</table>
+<p class="lil" style="margin:12px 0 0">Bundle supplements are charged <b>per person, per flight</b>. Option 1: Regular +Ft13,030, Plus +Ft17,913, Flexi +Ft33,535. Option 2: Regular +Ft12,610, Plus +Ft17,719, Flexi +Ft33,897 (Regular and Plus currently discounted "up to 5% off").</p>
+</div>
+
+<div class="grid2">
+  <div class="card"><h3>Flight cost per person</h3><div class="chartbox"><canvas id="fareChart"></canvas></div></div>
+  <div class="card">
+    <h3>What I'd actually book</h3>
+    <p><b>Basic, then add bags à la carte.</b> Bundles can't be mixed between passengers, but individual bags can. With 3 of you, one 20 kg checked bag plus one or two Priority slots covers two weeks of self-catering.</p>
+    <p class="lil">Three Plus bundles for Option 1 = <b>€771</b> for the group. Three Basic fares plus one checked bag and two Priority ≈ <b>€620–660</b>. À-la-carte prices only appear after a myRyanair login, so treat that as an estimate: roughly €19–60 per checked bag per flight, €6–38 for Priority.</p>
+    <p class="lil" style="margin-bottom:0"><b>Regular is the better bundle here.</b> It costs €27 less than Plus and gives you priority boarding and a 10 kg cabin bag — which for a self-catering trip where you're not hauling formalwear is usually enough, and it means no waiting at the belt in Corfu with a ferry to catch.</p>
+  </div>
+</div>
+
+<!-- ============ TRAVEL COST ============ -->
+<h2>Getting there and back — per person</h2>
+<div class="card">
+<table>
+  <thead><tr><th>Item</th><th>Detail</th><th class="n">Option 1</th><th class="n">Option 2</th></tr></thead>
+  <tbody>
+    <tr><td>Train Kyiv → Budapest</td><td>№9, kupe, 2800 UAH @ 52 UAH/EUR</td><td class="n">€54</td><td class="n">€54</td></tr>
+    <tr><td>Train Budapest → Kyiv</td><td>№10, kupe, 2800 UAH</td><td class="n">€54</td><td class="n">€54</td></tr>
+    <tr><td>Flights BUD ↔ CFU</td><td>Ryanair, Basic fare</td><td class="n">€158</td><td class="n">€191</td></tr>
+    <tr><td>Ferry Corfu ↔ Sarandë</td><td>~€25 each way</td><td class="n">€50</td><td class="n">€50</td></tr>
+    <tr><td>Bus 100E, both directions</td><td>Budapest centre ↔ airport</td><td class="n">€6</td><td class="n">€6</td></tr>
+    <tr><td>Corfu airport ↔ port taxi</td><td>~€12 per car ÷ 3, both ways</td><td class="n">€8</td><td class="n">€8</td></tr>
+    <tr class="total"><td>Travel total</td><td></td><td class="n">€330</td><td class="n">€363</td></tr>
+  </tbody>
+</table>
+<p class="lil" style="margin:12px 0 0">Kupe is the sensible class. Lux is 3400 UAH (~€65) each way — €22 more per person round trip for a 2-berth compartment, which with 3 of you doesn't divide neatly anyway.</p>
+</div>
+
+<!-- ============ 11 VS 14 NIGHTS ============ -->
+<h2>The real question — what do 3 extra nights cost?</h2>
+<p>Your Booking.com finds are <b>€500–550 for 11 nights for 3 people</b>, i.e. <b>€45–50 per night</b> for the apartment. That's a good rate: market data for Sarandë in September puts two-room apartments at €60–100 per night, and €40–80 near the promenade.</p>
+
+<div class="grid3">
+  <div class="card">
+    <h3>Option 1 · 11 nights</h3>
+    <div class="big o1">€500–550</div>
+    <div class="lil">whole apartment</div>
+    <div style="margin-top:14px;font-size:20px;font-weight:700">€167–183</div>
+    <div class="lil">per person</div>
+  </div>
+  <div class="card">
+    <h3>Option 2 · 14 nights</h3>
+    <div class="big o2">€640–730</div>
+    <div class="lil">whole apartment</div>
+    <div style="margin-top:14px;font-size:20px;font-weight:700">€213–243</div>
+    <div class="lil">per person</div>
+  </div>
+  <div class="card" style="background:#f2f7f4;border-color:#cde3d6">
+    <h3>The difference</h3>
+    <div class="big" style="color:var(--good)">+€47–60</div>
+    <div class="lil">per person, apartment only</div>
+    <div style="margin-top:14px;font-size:20px;font-weight:700">+€141</div>
+    <div class="lil">per person, all in</div>
+  </div>
+</div>
+
+<div class="card">
+<p style="margin-bottom:14px"><b>Why the range isn't just 3 × €47.</b> Option 2's extra nights are 9, 10 and 11 September — earlier in the month, so still closer to high-season pricing. Expect those three nights to run roughly 10–15% above your 11-night average rather than at it. The €640–730 band accounts for that.</p>
+<div class="chartbox"><canvas id="nightsChart"></canvas></div>
+</div>
+
+<!-- ============ FULL BUDGET ============ -->
+<h2>Full budget per person, against €1200</h2>
+<div class="card">
+<table>
+  <thead><tr><th>Item</th><th class="n">Option 1 · 14 days</th><th class="n">Option 2 · 16 days</th></tr></thead>
+  <tbody>
+    <tr><td>Travel (train, flights Basic, ferry, transfers)</td><td class="n">€330</td><td class="n">€363</td></tr>
+    <tr><td>Apartment, mid of range ÷ 3</td><td class="n">€175</td><td class="n">€228</td></tr>
+    <tr><td>Groceries and eating out, ~€17/day</td><td class="n">€210</td><td class="n">€260</td></tr>
+    <tr><td>Gym, 3× a week</td><td class="n">€35</td><td class="n">€40</td></tr>
+    <tr><td>Buffer</td><td class="n">€120</td><td class="n">€120</td></tr>
+    <tr class="total"><td>Total</td><td class="n">€870</td><td class="n">€1011</td></tr>
+    <tr><td class="lil">Headroom under €1200</td><td class="n ok">€330</td><td class="n ok">€189</td></tr>
+    <tr><td class="lil">Same, but with Regular fares</td><td class="n">€942</td><td class="n">€1081</td></tr>
+    <tr><td class="lil">Same, but with Plus fares</td><td class="n">€969</td><td class="n">€1109</td></tr>
+  </tbody>
+</table>
+</div>
+
+<div class="card"><h3>Where the money goes</h3><div class="chartbox tall"><canvas id="budgetChart"></canvas></div></div>
+
+<div class="card" style="background:#f2f7f4;border-color:#cde3d6">
+<p style="margin-bottom:0"><b>Both options fit, even on Plus fares.</b> Option 2 buys 3 extra nights on the beach for <b>€141 per person</b> — about €47 a day. Not expensive for a day by the sea, but not nothing either.</p>
+</div>
+
+<!-- ============ SIDE BY SIDE ============ -->
+<h2>Everything else, side by side</h2>
+<div class="card">
+<table>
+  <thead><tr><th>&nbsp;</th><th>Option 1</th><th>Option 2</th></tr></thead>
+  <tbody>
+    <tr><td>Nights in Sarandë</td><td>11</td><td class="ok">14</td></tr>
+    <tr><td>Days of leave</td><td class="ok">14</td><td>16</td></tr>
+    <tr><td>Cost per person</td><td class="ok">€870</td><td>€1011</td></tr>
+    <tr><td>Flights, group of 3</td><td class="ok">€474</td><td>€573</td></tr>
+    <tr><td>Arrival in Sarandë</td><td>~20:15, after dark</td><td class="ok">~17:00, daylight</td></tr>
+    <tr><td>Wait in Budapest, outbound</td><td>10 hours</td><td class="ok">6 hours</td></tr>
+    <tr><td>Longest single travel stretch</td><td>33 h door to door</td><td class="ok">30 h door to door</td></tr>
+    <tr><td>Return journey</td><td colspan="2" style="text-align:center">Identical — Wed 23 Sep, 10:45</td></tr>
+    <tr><td><b>Train tickets on sale</b></td><td class="mid">~22 August</td><td class="no">~19 August</td></tr>
+  </tbody>
+</table>
+</div>
+
+<!-- ============ ACTIONS ============ -->
+<h2>What to do, in order</h2>
+<div class="card">
+<ul>
+  <li><b>Today — set up Дія.Підпис</b> for all three of you in the Ukrzaliznytsia app. Required for international tickets since 1 August. Doing this while berths sell out is how you lose the train.</li>
+  <li><b>Decide between the options before 19 August</b> — that's when Option 2's train opens. Option 1 keeps the decision open three days longer.</li>
+  <li><b>Book the flights next.</b> Both legs show "5 seats left at this price", and this is the piece whose price moves. Lock it in once the dates are settled.</li>
+  <li><b>Be online the morning rail sales open</b>, with the Kyiv → Chop → Záhony → Budapest route as backup if kupe sells out.</li>
+  <li><b>Book the apartment</b> on a free-cancellation rate — group size is 3 today but was 2–4 last week.</li>
+  <li><b>Book the Corfu–Sarandë ferry online</b> in advance, especially the outbound leg.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Apartment search — where to look</h3>
+<p><b>Kodra (Kodrra)</b> is the district that matches what you asked for: quieter and more residential than the centre, low-rise blocks, neighbourhood groceries and markets, 10–15 minutes' walk to the promenade and the beaches, about 15 minutes from the ferry port. Plazhi Era is the tucked-away local beach there.</p>
+<p style="margin-bottom:0"><b>Avoid Qender</b>, the central district around the port and main boardwalk — that's where the bars and the noise are. It's the obvious choice on Booking's map and the wrong one for this trip.</p>
+</div>
+
+<div class="foot">
+Flight fares verified live on Ryanair's booking engine, 3 adults, 17 Aug 2026 · HUF/EUR 362 · UAH/EUR 52 ·
+Ferry timetable <a href="https://ionianseaways.com/timetable/">Ionian Seaways</a> ·
+Train №9/10 <a href="https://poizdato.net/rozklad-poizdiv/kyiv--budapesht/">poizdato.net</a> ·
+Sarandë rates and districts from <a href="https://www.albania-spirit.com/guides/where-to-stay-saranda/">Albania Spirit</a> and <a href="https://www.jadescapades.com/kodrra-saranda/">Jadescapades</a>
+</div>
+
+</div>
+
+<script>
+const O1='#2b7a9b', O2='#d98324', GRID='#e6ecef', MUTED='#5d7280';
+Chart.defaults.font.family='-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Roboto,sans-serif';
+Chart.defaults.color=MUTED;
+const eur=v=>'€'+v;
+
+new Chart(document.getElementById('fareChart'),{
+  type:'bar',
+  data:{labels:['Basic','Regular','Plus','Flexi Plus'],
+    datasets:[
+      {label:'Option 1',data:[158,230,257,343],backgroundColor:O1,borderRadius:4},
+      {label:'Option 2',data:[191,261,289,378],backgroundColor:O2,borderRadius:4}]},
+  options:{responsive:true,maintainAspectRatio:false,
+    plugins:{legend:{position:'bottom',labels:{boxWidth:12,padding:16}},
+      tooltip:{callbacks:{label:c=>c.dataset.label+': '+eur(c.raw)}}},
+    scales:{y:{beginAtZero:true,ticks:{callback:eur},grid:{color:GRID}},x:{grid:{display:false}}}}
+});
+
+new Chart(document.getElementById('nightsChart'),{
+  type:'bar',
+  data:{labels:['Apartment','Food','Flights','Gym'],
+    datasets:[
+      {label:'Option 1 · 11 nights',data:[175,210,158,35],backgroundColor:O1,borderRadius:4},
+      {label:'Option 2 · 14 nights',data:[228,260,191,40],backgroundColor:O2,borderRadius:4}]},
+  options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,
+    plugins:{legend:{position:'bottom',labels:{boxWidth:12,padding:16}},
+      title:{display:true,text:'Per person — where the 3 extra nights actually land',
+        color:'#1b2a33',font:{size:13,weight:'600'},padding:{bottom:12}},
+      tooltip:{callbacks:{label:c=>c.dataset.label+': '+eur(c.raw)}}},
+    scales:{x:{beginAtZero:true,ticks:{callback:eur},grid:{color:GRID}},y:{grid:{display:false}}}}
+});
+
+new Chart(document.getElementById('budgetChart'),{
+  type:'bar',
+  data:{labels:['Option 1 · 14 days','Option 2 · 16 days'],
+    datasets:[
+      {label:'Travel',data:[330,363],backgroundColor:'#2b7a9b',borderRadius:3},
+      {label:'Apartment',data:[175,228],backgroundColor:'#d98324',borderRadius:3},
+      {label:'Food',data:[210,260],backgroundColor:'#7fa650',borderRadius:3},
+      {label:'Gym',data:[35,40],backgroundColor:'#9b7bb5',borderRadius:3},
+      {label:'Buffer',data:[120,120],backgroundColor:'#b9c5cc',borderRadius:3},
+      {label:'Headroom under €1200',data:[330,189],backgroundColor:'#eef2f4',borderRadius:3}]},
+  options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,
+    plugins:{legend:{position:'bottom',labels:{boxWidth:12,padding:14}},
+      tooltip:{callbacks:{label:c=>c.dataset.label+': '+eur(c.raw)}}},
+    scales:{x:{stacked:true,beginAtZero:true,max:1200,ticks:{callback:eur},grid:{color:GRID}},
+      y:{stacked:true,grid:{display:false}}}}
+});
+</script>
+</body>
+</html>
